@@ -1,0 +1,99 @@
+{
+	"configurations": [
+		{
+			"directories": [
+				{
+					"build": ".",
+					"childIndexes": [1, 2, 3],
+					"jsonFile": "directory-.-Debug-f5ebdc15457944623624.json",
+					"minimumCMakeVersion": {
+						"string": "3.13"
+					},
+					"projectIndex": 0,
+					"source": ".",
+					"targetIndexes": [0]
+				},
+				{
+					"build": "rnreanimated_autolinked_build",
+					"jsonFile": "directory-rnreanimated_autolinked_build-Debug-cba61fc17d85bfee66ad.json",
+					"minimumCMakeVersion": {
+						"string": "3.13"
+					},
+					"parentIndex": 0,
+					"projectIndex": 0,
+					"source": "/Volumes/developer/jscode/templates/next-nest-directus-native/apps/mobile/node_modules/react-native-reanimated/android/build/generated/source/codegen/jni",
+					"targetIndexes": [1]
+				},
+				{
+					"build": "safeareacontext_autolinked_build",
+					"jsonFile": "directory-safeareacontext_autolinked_build-Debug-cc01f4be975dd31645ab.json",
+					"minimumCMakeVersion": {
+						"string": "3.13"
+					},
+					"parentIndex": 0,
+					"projectIndex": 0,
+					"source": "/Volumes/developer/jscode/templates/next-nest-directus-native/apps/mobile/node_modules/react-native-safe-area-context/android/src/main/jni",
+					"targetIndexes": [3]
+				},
+				{
+					"build": "rnworklets_autolinked_build",
+					"jsonFile": "directory-rnworklets_autolinked_build-Debug-bf650a733cc8a264d6ec.json",
+					"minimumCMakeVersion": {
+						"string": "3.13"
+					},
+					"parentIndex": 0,
+					"projectIndex": 0,
+					"source": "/Volumes/developer/jscode/templates/next-nest-directus-native/apps/mobile/node_modules/react-native-worklets/android/build/generated/source/codegen/jni",
+					"targetIndexes": [2]
+				}
+			],
+			"name": "Debug",
+			"projects": [
+				{
+					"directoryIndexes": [0, 1, 2, 3],
+					"name": "appmodules",
+					"targetIndexes": [0, 1, 2, 3]
+				}
+			],
+			"targets": [
+				{
+					"directoryIndex": 0,
+					"id": "appmodules::@6890427a1f51a3e7e1df",
+					"jsonFile": "target-appmodules-Debug-f2bc77b5d1920ad887a3.json",
+					"name": "appmodules",
+					"projectIndex": 0
+				},
+				{
+					"directoryIndex": 1,
+					"id": "react_codegen_rnreanimated::@8afabad14bfffa3f8b9a",
+					"jsonFile": "target-react_codegen_rnreanimated-Debug-ec05fb3e8f8c6a5cba8b.json",
+					"name": "react_codegen_rnreanimated",
+					"projectIndex": 0
+				},
+				{
+					"directoryIndex": 3,
+					"id": "react_codegen_rnworklets::@68f58d84d4754f193387",
+					"jsonFile": "target-react_codegen_rnworklets-Debug-793031709138b4b5ef42.json",
+					"name": "react_codegen_rnworklets",
+					"projectIndex": 0
+				},
+				{
+					"directoryIndex": 2,
+					"id": "react_codegen_safeareacontext::@7984cd80db47aa7b952a",
+					"jsonFile": "target-react_codegen_safeareacontext-Debug-1c2598946483ab1fc307.json",
+					"name": "react_codegen_safeareacontext",
+					"projectIndex": 0
+				}
+			]
+		}
+	],
+	"kind": "codemodel",
+	"paths": {
+		"build": "/Volumes/developer/jscode/templates/next-nest-directus-native/apps/mobile/android/app/.cxx/Debug/123l3jq5/x86_64",
+		"source": "/Volumes/developer/jscode/templates/next-nest-directus-native/apps/mobile/node_modules/react-native/ReactAndroid/cmake-utils/default-app-setup"
+	},
+	"version": {
+		"major": 2,
+		"minor": 3
+	}
+}

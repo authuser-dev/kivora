@@ -1,0 +1,31 @@
+{
+	"chat.tools.terminal.autoApprove": {
+		"git reset": true,
+		"npx react-native": true,
+		"/^cd /Volumes/developer/jscode/templates/next-nest-directus-native/apps/mobile/ios && node \\.\\./node_modules/react-native/cli\\.js config 2>/dev/null \\| python3 -c \"import sys,json; d=json\\.load\\(sys\\.stdin\\); print\\(json\\.dumps\\(d\\.get\\('project'\\), indent=2\\)\\)\"$/": {
+			"approve": true,
+			"matchCommandLine": true
+		},
+		"/^node -e \"process\\.chdir\\('\\.\\.'\\); process\\.argv=\\['','','config'\\]; require\\('@react-native-community/cli'\\)\\.run\\(\\)\" 2>/dev/null \\| python3 -c \"import sys,json; d=json\\.load\\(sys\\.stdin\\); print\\(json\\.dumps\\(d\\.get\\('project'\\), indent=2\\)\\)\"$/": {
+			"approve": true,
+			"matchCommandLine": true
+		},
+		"/^cat /Volumes/developer/jscode/templates/next-nest-directus-native/apps/mobile/node_modules/@react-native-community/cli/package\\.json \\| python3 -c \"import sys,json; d=json\\.load\\(sys\\.stdin\\); print\\('deps', d\\.get\\('dependencies',\\{\\}\\)\\); print\\('version', d\\.get\\('version'\\)\\)\"$/": {
+			"approve": true,
+			"matchCommandLine": true
+		},
+		"/^npx react-native config 2>/dev/null \\| python3 -c \"import sys,json; d=json\\.load\\(sys\\.stdin\\); print\\('root',d\\.get\\('root'\\)\\); print\\(json\\.dumps\\(d\\.get\\('project'\\), indent=2\\)\\)\"$/": {
+			"approve": true,
+			"matchCommandLine": true
+		},
+		"pod": true,
+		"/^cat /Volumes/developer/jscode/templates/next-nest-directus-native/apps/mobile/node_modules/react-native-reanimated/package\\.json \\| python3 -c \"import sys,json; d=json\\.load\\(sys\\.stdin\\); print\\('dependencies=', d\\.get\\('dependencies',\\{\\}\\)\\)\"$/": {
+			"approve": true,
+			"matchCommandLine": true
+		},
+		"/^cat /Volumes/developer/jscode/templates/next-nest-directus-native/apps/mobile/node_modules/react-native-reanimated/package\\.json \\| python3 -c \"import sys,json; d=json\\.load\\(sys\\.stdin\\); print\\('peerDependencies=', d\\.get\\('peerDependencies',\\{\\}\\)\\)\"$/": {
+			"approve": true,
+			"matchCommandLine": true
+		}
+	}
+}

@@ -1,0 +1,12 @@
+{
+	"backtraceGraph": {
+		"commands": [],
+		"files": [],
+		"nodes": []
+	},
+	"installers": [],
+	"paths": {
+		"build": "rnreanimated_autolinked_build",
+		"source": "/Volumes/developer/jscode/templates/next-nest-directus-native/apps/mobile/node_modules/react-native-reanimated/android/build/generated/source/codegen/jni"
+	}
+}

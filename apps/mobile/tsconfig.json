@@ -1,0 +1,21 @@
+{
+	"extends": "@react-native/typescript-config",
+	"compilerOptions": {
+		"lib": ["ES2024"],
+		"jsx": "react-jsx",
+		"strict": true,
+		"skipLibCheck": true,
+		"esModuleInterop": true,
+		"resolveJsonModule": true,
+		"declaration": true,
+		"declarationMap": true,
+		"sourceMap": true,
+		"moduleResolution": "bundler",
+		"baseUrl": ".",
+		"paths": {
+			"@/*": ["app/*"]
+		}
+	},
+	"include": ["App.tsx", "app", "src", "__tests__", "nativewind-env.d.ts"],
+	"exclude": ["node_modules", "ios", "android", "build", "dist"]
+}
